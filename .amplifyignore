@@ -1,0 +1,5 @@
+.agents/
+aws-toolkit-tree.json
+.env*
+.secrets/
+node_modules/

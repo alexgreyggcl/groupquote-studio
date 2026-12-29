@@ -1,0 +1,2 @@
+38837c007b7da897c8f87b6e5fddc9a0ae2149aeace2c375c3843be6e60ed1cd  .agents/skills/aws-amplify/SKILL.md
+acde7a86ab164476923b621774858e7ed21dc66d892d9919af138d66d8b36a58  dist/index.html
